@@ -1,42 +1,18 @@
-<p align="center">
-  <img src="./assets/terminal.svg" width="860" alt="Terminal showing an nmap-style scan of Srikanth Sankar: backend in C# and .NET 9, frontend in Angular and React, data in SQL Server, MongoDB, Redis and RabbitMQ, appsec with Burp Suite and Nmap. Verdict: builds it, then tries to break it, then fixes it.">
-</p>
+<p align="center"><img src="./assets/bento.svg" width="100%" alt="Srikanth Sankar, full stack developer at SwiftAnt, Bengaluru. Builds insurance and logistics applications with C#, .NET and Angular, and does authorized web application security testing. 6 production apps shipped, 2+ years building, 1 peer-reviewed paper."><img src="./assets/building.svg" width="66.6%" alt="Now building: ClaimGuard, an insurance claims platform in .NET 9 and Angular, built the secure way and then pentested."><a href="https://www.linkedin.com/in/srikanth-io/"><img src="./assets/contact.svg" width="33.3%" alt="LinkedIn: in/srikanth-io"></a></p>
 
-## Assessment report: srikanth-io
+<details>
+<summary>Text version</summary>
 
-**Target:** Srikanth Sankar, Full Stack Developer at SwiftAnt, Bengaluru.<br>
-**Scope:** one developer who also does authorized web application penetration testing.<br>
-**Method:** read what he ships, then try to break it.
+**Srikanth Sankar**, Full Stack Developer at SwiftAnt, Bengaluru.
 
-| ID | Finding | Severity | Status |
-|---|---|---|---|
-| SS-01 | Ships production web and mobile apps for insurance and logistics clients. Six so far. | High | Confirmed |
-| SS-02 | Tests the same kind of apps for broken access control, SQL injection and XSS with Burp Suite and Nmap. | High | Confirmed |
-| SS-03 | Writes the VAPT report, then sits with the developers and retests the fix. | Medium | Confirmed |
-| SS-04 | Published a peer-reviewed paper: Virtual Top Try-On Using Deep Learning (ISJEM, 2023). | Medium | [Confirmed](https://doi.org/10.55041/ISJEM00806) |
-| SS-05 | Cisco CyberOps Associate. | Info | In progress |
-| SS-06 | Repository list is empty. | Low | Fix in progress, see below |
+I build insurance and logistics applications with C#, .NET and Angular, from the first requirement call to the production release. I also test web applications for security issues, with authorization, and write the reports that get them fixed.
 
-## Remediation plan
+- **Build with:** C#, .NET 9, ASP.NET Core, microservices, Angular, React, Next.js, React Native, TypeScript, SQL Server, MongoDB, Redis, RabbitMQ, Elasticsearch, Azure, Docker
+- **Break with:** Burp Suite, Nmap, OWASP Top 10, IDOR, SQL injection, XSS, VAPT reports
+- **Now building:** ClaimGuard, an insurance claims platform in .NET 9 and Angular
+- **Paper:** [Virtual Top Try-On Using Deep Learning](https://doi.org/10.55041/ISJEM00806), ISJEM, May 2023
+- **Contact:** [LinkedIn](https://www.linkedin.com/in/srikanth-io/)
 
-**ClaimGuard** is what fills this account next: an insurance claims platform in .NET 9 and Angular. The `main` branch is built the secure way, with a threat model, security checks in CI, and my own pentest report against it. Every feature goes in through a pull request.
+Authorized testing only. No client names, URLs or findings live in this account.
 
-## Stack
-
-| Layer | Tools |
-|---|---|
-| Back end | C#, .NET 9, ASP.NET Core Web API, microservices, event-driven architecture |
-| Front end | Angular, React, Next.js, React Native, TypeScript |
-| Data and messaging | SQL Server, MongoDB, Redis, RabbitMQ, Elasticsearch |
-| Cloud and tools | Azure, Docker, Git |
-| Security | Burp Suite, Nmap, OWASP Top 10, VAPT reporting |
-
-## Rules of engagement
-
-- Authorized testing only.
-- No client names, URLs or findings live in this account. Everything security-related here targets my own code.
-- Found a bug in one of my repos? Open an issue. I will thank you and write the fix.
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/srikanth-io/)
+</details>
