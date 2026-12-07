@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 160" width="576" role="img" aria-label="Now building: ClaimGuard, an insurance claims platform in .NET 9 and Angular, built securely and then pentested">
+<rect x="0.5" y="0.5" width="563" height="150" rx="14" fill="#161b22" stroke="#30363d"/>
+<circle cx="32" cy="33" r="5" fill="#3fb950"><animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/></circle>
+<text x="46" y="38" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="600" fill="#3fb950" text-anchor="start" >Now building</text>
+<text x="26" y="74" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#e6edf3" text-anchor="start" >ClaimGuard</text>
+<text x="26" y="100" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#c9d1d9" text-anchor="start" >An insurance claims platform in .NET 9 and Angular. Built the secure way,</text>
+<text x="26" y="120" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13.5" font-weight="400" fill="#c9d1d9" text-anchor="start" >then pentested by me, with the threat model and the report in the repo.</text>
+</svg>
