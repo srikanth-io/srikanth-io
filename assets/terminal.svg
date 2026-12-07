@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 386" width="860" role="img" aria-label="Terminal: an nmap-style scan of Srikanth Sankar listing backend, frontend, data and appsec skills">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:15px;white-space:pre}.l{opacity:0;animation:a .01s linear forwards}@keyframes a{to{opacity:1}}.c{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}@media (prefers-reduced-motion:reduce){.l{opacity:1;animation:none}.c{animation:none}}</style>
+<rect width="860" height="386" rx="12" fill="#0d1117" stroke="#30363d"/>
+<circle cx="24" cy="24" r="6" fill="#ff5f56"/><circle cx="44" cy="24" r="6" fill="#ffbd2e"/><circle cx="64" cy="24" r="6" fill="#27c93f"/>
+<text x="430" y="29" text-anchor="middle" fill="#8b949e" style="font-size:13px">srikanth-io: ~</text>
+<line x1="0" y1="46" x2="860" y2="46" stroke="#30363d"/>
+<text class="l" x="24" y="78" fill="#7ee787" style="animation-delay:0.3s" xml:space="preserve">$ whoami</text>
+<text class="l" x="24" y="104" fill="#e6edf3" style="animation-delay:1.2s" xml:space="preserve">srikanth sankar  ·  full stack developer  ·  bengaluru</text>
+<text class="l" x="24" y="130" fill="#7ee787" style="animation-delay:1.5s" xml:space="preserve">$ nmap -sV srikanth-io</text>
+<text class="l" x="24" y="156" fill="#8b949e" style="animation-delay:2.4s" xml:space="preserve">PORT      STATE     SERVICE     VERSION</text>
+<text class="l" x="24" y="182" fill="#79c0ff" style="animation-delay:2.8s" xml:space="preserve">443/tcp   open      backend     C#, .NET 9, ASP.NET Core, microservices</text>
+<text class="l" x="24" y="208" fill="#79c0ff" style="animation-delay:3.1s" xml:space="preserve">4200/tcp  open      frontend    Angular, React, Next.js, React Native</text>
+<text class="l" x="24" y="234" fill="#79c0ff" style="animation-delay:3.5s" xml:space="preserve">1433/tcp  open      data        SQL Server, MongoDB, Redis, RabbitMQ</text>
+<text class="l" x="24" y="260" fill="#79c0ff" style="animation-delay:3.9s" xml:space="preserve">8080/tcp  open      appsec      Burp Suite, Nmap, OWASP Top 10</text>
+<text class="l" x="24" y="286" fill="#f0883e" style="animation-delay:4.2s" xml:space="preserve">22/tcp    filtered  client-work authorized eyes only</text>
+<text class="l" x="24" y="312" fill="#7ee787" style="animation-delay:4.5s" xml:space="preserve">$ cat verdict.txt</text>
+<text class="l" x="24" y="338" fill="#e6edf3" style="animation-delay:5.5s" xml:space="preserve">builds it. then tries to break it. then fixes it.</text>
+<rect class="c" x="473" y="324" width="9" height="17" fill="#e6edf3" style="opacity:0;animation:a .01s 5.8s forwards, b 1s 5.8s steps(1) infinite"/>
+</svg>
